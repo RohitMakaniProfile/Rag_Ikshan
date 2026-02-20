@@ -1,0 +1,47 @@
+[
+  {
+    "outcome": "Conversion Increase",
+    "domain": "Pricing & Offer",
+    "task": "Fix pricing page drop-off",
+    "rca_tags": ["weak_value_prop", "pricing_confusion", "cta_friction"],
+    "evidence_needed": ["pricing_page", "cta_map", "competitor_pricing"],
+    "tool_categories": ["analytics", "heatmaps", "copywriting", "ab_testing"],
+    "primary_ai_pathway": ["crawler", "pricing_extractor", "funnel_analyzer", "competitor_engine", "reporter"]
+  },
+  {
+    "outcome": "Lead Generation",
+    "domain": "Content",
+    "task": "Increase inbound leads from blog/content",
+    "rca_tags": ["poor_distribution", "weak_positioning", "no_social_proof", "low_tracking"],
+    "evidence_needed": ["site_copy", "blog_structure", "cta_map"],
+    "tool_categories": ["seo", "content_ai", "analytics", "crm"],
+    "primary_ai_pathway": ["crawler", "content_extractor", "seo_analyzer", "reporter"]
+  },
+  {
+    "outcome": "Retention",
+    "domain": "Onboarding",
+    "task": "Reduce churn in first 30 days",
+    "rca_tags": ["lack_of_clarity", "no_automation", "integration_gap", "skill_gap"],
+    "evidence_needed": ["onboarding_flow", "email_sequences", "product_walkthroughs"],
+    "tool_categories": ["email_automation", "product_analytics", "crm", "in_app_messaging"],
+    "primary_ai_pathway": ["crawler", "onboarding_extractor", "retention_analyzer", "reporter"]
+  },
+  {
+    "outcome": "ORM / Reputation",
+    "domain": "ORM",
+    "task": "Improve online reputation and review signals",
+    "rca_tags": ["low_trust", "no_social_proof", "weak_positioning"],
+    "evidence_needed": ["review_signals", "orm_mentions", "competitor_reviews"],
+    "tool_categories": ["orm_tools", "review_management", "social_listening"],
+    "primary_ai_pathway": ["orm_crawler", "reputation_analyzer", "competitor_engine", "reporter"]
+  },
+  {
+    "outcome": "Conversion Increase",
+    "domain": "Onboarding",
+    "task": "Fix trial-to-paid conversion",
+    "rca_tags": ["weak_offer", "cta_friction", "no_automation", "low_trust"],
+    "evidence_needed": ["pricing_page", "onboarding_flow", "email_sequences"],
+    "tool_categories": ["email_automation", "ab_testing", "product_analytics"],
+    "primary_ai_pathway": ["crawler", "funnel_analyzer", "retention_analyzer", "reporter"]
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "tool_name": "Hotjar",
+    "category": "heatmaps",
+    "best_for_tasks": ["pricing page drop-off", "landing page issues", "cta friction analysis"],
+    "solves_rca": ["cta_friction", "pricing_confusion", "low_tracking"],
+    "skill_level": "low",
+    "pricing": "freemium",
+    "integrations": ["GA4", "Zapier", "HubSpot"],
+    "proof_signals": { "marketplaces": ["zapier", "google_workspace"], "datapoints": 380 }
+  },
+  {
+    "tool_name": "Semrush",
+    "category": "seo",
+    "best_for_tasks": ["increase inbound leads", "content gap analysis", "keyword ranking"],
+    "solves_rca": ["poor_distribution", "weak_positioning", "low_tracking"],
+    "skill_level": "medium",
+    "pricing": "paid",
+    "integrations": ["Google Search Console", "GA4"],
+    "proof_signals": { "marketplaces": ["google_workspace"], "datapoints": 520 }
+  },
+  {
+    "tool_name": "ActiveCampaign",
+    "category": "email_automation",
+    "best_for_tasks": ["reduce churn in first 30 days", "trial-to-paid conversion", "onboarding sequences"],
+    "solves_rca": ["no_automation", "integration_gap", "weak_offer"],
+    "skill_level": "medium",
+    "pricing": "paid",
+    "integrations": ["Zapier", "Shopify", "Salesforce"],
+    "proof_signals": { "marketplaces": ["zapier", "ms_store"], "datapoints": 610 }
+  },
+  {
+    "tool_name": "Mixpanel",
+    "category": "product_analytics",
+    "best_for_tasks": ["reduce churn", "trial-to-paid conversion", "feature adoption tracking"],
+    "solves_rca": ["low_tracking", "no_automation", "integration_gap"],
+    "skill_level": "medium",
+    "pricing": "freemium",
+    "integrations": ["Segment", "Zapier", "Slack"],
+    "proof_signals": { "marketplaces": ["zapier", "google_workspace"], "datapoints": 490 }
+  },
+  {
+    "tool_name": "Clearscope",
+    "category": "content_ai",
+    "best_for_tasks": ["increase inbound leads from blog", "content quality improvement"],
+    "solves_rca": ["weak_positioning", "poor_distribution", "lack_of_clarity"],
+    "skill_level": "low",
+    "pricing": "paid",
+    "integrations": ["Google Docs", "WordPress"],
+    "proof_signals": { "marketplaces": ["google_workspace"], "datapoints": 210 }
+  },
+  {
+    "tool_name": "Optimizely",
+    "category": "ab_testing",
+    "best_for_tasks": ["fix pricing page drop-off", "trial-to-paid conversion", "cta optimization"],
+    "solves_rca": ["cta_friction", "pricing_confusion", "weak_offer"],
+    "skill_level": "high",
+    "pricing": "paid",
+    "integrations": ["Salesforce", "GA4", "Segment"],
+    "proof_signals": { "marketplaces": ["google_workspace", "ms_store"], "datapoints": 440 }
+  },
+  {
+    "tool_name": "Trustpilot",
+    "category": "review_management",
+    "best_for_tasks": ["improve online reputation", "build social proof"],
+    "solves_rca": ["low_trust", "no_social_proof", "weak_positioning"],
+    "skill_level": "low",
+    "pricing": "freemium",
+    "integrations": ["Zapier", "Shopify"],
+    "proof_signals": { "marketplaces": ["zapier"], "datapoints": 300 }
+  },
+  {
+    "tool_name": "Intercom",
+    "category": "in_app_messaging",
+    "best_for_tasks": ["reduce churn in first 30 days", "fix trial-to-paid conversion", "onboarding"],
+    "solves_rca": ["lack_of_clarity", "no_automation", "cta_friction"],
+    "skill_level": "medium",
+    "pricing": "paid",
+    "integrations": ["Salesforce", "HubSpot", "Zapier"],
+    "proof_signals": { "marketplaces": ["zapier", "google_workspace", "ms_store"], "datapoints": 720 }
+  }
+]
